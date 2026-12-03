@@ -1,6 +1,6 @@
 # Privacy Policy — Slay & Scroll
 
-**Effective date: 25 November 2026**
+**Effective date: 3 December 2026**
 
 Slay & Scroll ("the App") is a short-video app: you can watch short videos,
 post your own, like and comment, follow creators, and discover new videos.
@@ -28,6 +28,8 @@ If you do not agree with this policy, please do not use the App.
   on your profile's About sheet as "Account based in …". There is no
   option to change it in the App.
 - Profile photo (optional)
+- Profile video (optional, up to 15 seconds) and its poster frame, if you choose a profile video instead of a photo
+- Profile music choice (optional) — the free sound you pick to play on your profile, if you choose photo with background music
 - Bio (optional, up to 150 characters)
 - Interests you pick during onboarding (optional)
 
@@ -225,9 +227,9 @@ slayscroll73@gmail.com and we will delete the account.
 ## 7. Permissions the App asks for
 
 - **Internet** — to load videos and talk to the App's servers.
-- **Photos and videos** — only the photos and videos you choose to
-  upload (profile photo, video posts, messages, chains, comments, or
-  battle chat), picked through the system file picker.
+- **Camera** — only when you record a video or take a photo inside the App.
+- **Microphone** — only when you record video or voice notes, so your recordings have sound.
+- **Photos and videos** — only the photos and videos you choose to upload (profile photo or profile video, video posts, messages, chains, comments, or battle chat), chosen in the App's media picker.
 - **Notifications** — only if you allow them, to alert you about activity
   in the App.
 
@@ -268,3 +270,6 @@ new policy.
 Questions, requests, or complaints about privacy:
 
 **Email: slayscroll73@gmail.com**
+
+- Profile video (optional, up to 15 seconds) and its poster frame, if you choose a profile video instead of a photo
+- Profile music choice (optional) — the free sound you pick to play on your profile, 
