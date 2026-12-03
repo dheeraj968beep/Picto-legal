@@ -271,5 +271,3 @@ Questions, requests, or complaints about privacy:
 
 **Email: slayscroll73@gmail.com**
 
-- Profile video (optional, up to 15 seconds) and its poster frame, if you choose a profile video instead of a photo
-- Profile music choice (optional) — the free sound you pick to play on your profile, 
