@@ -270,4 +270,3 @@ new policy.
 Questions, requests, or complaints about privacy:
 
 **Email: slayscroll73@gmail.com**
-
