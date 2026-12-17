@@ -1,6 +1,6 @@
 # Privacy Policy — Slay & Scroll
 
-**Effective date: 17 December 2026**
+**Effective date: 18 December 2026**
 
 Slay & Scroll ("the App") is a social app: you can post text, photos and
 videos, start and join Debate Posts, watch videos, reply, repost and quote,
@@ -48,6 +48,15 @@ share to (for example WhatsApp). Only content that is already public is
 shown in previews. Private-account content is not included in public
 previews.
 
+**1.3A Slay AI assistant (@slay)**
+If you mention @slay in a public post or reply, your question and the
+public post it replies to are sent to our AI providers (Groq and/or
+Google AI) to generate an answer, posted as a reply from the labelled
+@slay AI account. We never send your email, date of birth, direct
+messages or private-account content to AI providers. AI answers can
+be wrong. Do not put personal or sensitive information in a question
+to @slay.
+
 **1.4 Reports and blocks (safety)**
 Reports you file (reason and any note) and users you block. A post, reply,
 video or comment reported by three different users is hidden automatically
@@ -94,6 +103,8 @@ Only providers needed to run the App:
 - **Google** — Sign-In (account email/name/photo), Firebase push
   notifications, AdMob advertising, Google Play payments.
 - **Giphy** — GIF search terms.
+- **Groq and Google AI** — generating @slay AI answers from your public
+  question and the public post it replies to.
 - **Resend** — sending account/support email.
 Public content can be viewed by anyone using the App, and public share links
 work outside the App. Private content is shown only to people your settings

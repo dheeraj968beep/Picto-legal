@@ -1,6 +1,6 @@
 # Terms — Slay & Scroll
 
-**Last updated: 17 December 2026**
+**Last updated: 18 December 2026**
 
 **Who can use Slay & Scroll.** You must be at least 18. By creating an
 account (email or Google) you confirm you meet this requirement and that your
@@ -14,6 +14,13 @@ store, show and distribute that content in the App and, for public content,
 in share-link previews outside the App, so people can view, reply, repost,
 quote, like and share it. You can delete your content and account at any
 time; copies already shared by others may remain.
+
+**Slay AI (@slay).** @slay is an AI assistant account, clearly
+labelled AI. Mentioning @slay in a public post or reply asks it a
+question and it replies in the thread. AI answers can be wrong and
+are not professional advice; do not rely on them for medical, legal,
+financial or safety decisions. Question limits apply. Do not try to
+make @slay produce banned content or manipulate Debate counts.
 
 **Debate Posts.** Debate replies must start with @YES or @NO and meet the
 minimum length shown in the App. One counted position per user per debate;
