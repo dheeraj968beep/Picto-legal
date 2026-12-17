@@ -1,272 +1,152 @@
 # Privacy Policy — Slay & Scroll
 
-**Effective date: 3 December 2026**
+**Effective date: 17 December 2026**
 
-Slay & Scroll ("the App") is a short-video app: you can watch short videos,
-post your own, like and comment, follow creators, and discover new videos.
-The App is operated by an individual developer based in India.
+Slay & Scroll ("the App") is a social app: you can post text, photos and
+videos, start and join Debate Posts, watch videos, reply, repost and quote,
+follow creators, message other users, and share posts and videos to other
+apps. The App is operated by an individual developer based in India.
 
-Contact for privacy questions and requests:
-
-**Email: slayscroll73@gmail.com**
+Contact for privacy questions and requests: **slayscroll73@gmail.com**
 
 If you do not agree with this policy, please do not use the App.
 
-## 1. Information we collect
+### 1. Information we collect
 
-### 1.1 Account information (you give this to us when you sign up)
+**1.1 Account information**
+- Email address, username, and display name (display names are unique and
+  cannot be an email address).
+- Password — stored only as a secure hash, never in plain text. If you sign
+  up with Google, we receive your Google account email, name and profile
+  photo from Google to create or sign in to your account; we never receive
+  your Google password.
+- Date of birth — used only to check that you are 18 or older. It is never
+  shown publicly and never returned by the App's programming interface.
+- Country — detected from your IP address at sign-up and stored as your
+  account country, shown on your profile's About sheet as "Account based
+  in …". There is no option to change it in the App. We do not collect
+  precise/GPS location.
+- Profile photo, bio and interests (optional).
 
-- Email address
-- Username
-- Password — stored only as a secure hash, never in plain text
-- Display name
-- Date of birth — used only to check that you are 18 or older (see
-  section 6). Your date of birth is never shown publicly and is never
-  returned by the App's programming interface.
-- Country — when you sign up, the App sends your device's region (for
-  example, IN for India). We store it as your account country and show it
-  on your profile's About sheet as "Account based in …". There is no
-  option to change it in the App.
-- Profile photo (optional)
-- Profile video (optional, up to 15 seconds) and its poster frame, if you choose a profile video instead of a photo
-- Profile music choice (optional) — the free sound you pick to play on your profile, if you choose photo with background music
-- Bio (optional, up to 150 characters)
-- Interests you pick during onboarding (optional)
+**1.2 Content you create**
+- Posts, Debate Posts, replies, quotes, photos and videos you upload, and
+  their captions. Content is shown according to your account privacy
+  (public or private) and the audience/reply settings you choose.
+- Likes, reposts, bookmarks, follows, shares, poll votes, and Debate
+  positions (@YES/@NO).
+- Messages you send, including direct messages with photos, videos, voice
+  notes and shared-post cards, and message requests.
+- View counts, and basic signup/login attempt records (type, result and
+  reason only — no passwords) used to keep accounts secure and count
+  sign-ups.
 
-### 1.2 Content you create
+**1.3 Sharing outside the App**
+When you share a public post, video or profile, the share link
+(slayscroll.slayscroll.workers.dev) shows a preview card — author name,
+username, post text/caption and image or video thumbnail — in the app you
+share to (for example WhatsApp). Only content that is already public is
+shown in previews. Private-account content is not included in public
+previews.
 
-- Videos and photos you upload, and their captions. They are stored in
-  cloud storage and shown to other users according to your account
-  privacy and the audience you choose for the post.
-- Likes, comments and replies, follows, and shares. Comments can include
-  a photo or GIF you attach.
-- Messages you send, including direct messages with photos, videos,
-  voice notes, stickers, and replies to chains.
-- Chain items you add, including photos, videos, captions, and link
-  stickers.
-- Battle chat messages, including photos and GIFs you send there.
-- View counts on your videos.
+**1.4 Reports and blocks (safety)**
+Reports you file (reason and any note) and users you block. A post, reply,
+video or comment reported by three different users is hidden automatically
+until reviewed by a person.
 
-### 1.3 Reports and blocks (safety)
+**1.5 Advertising — Google AdMob**
+Ads are clearly labelled. To serve ads, Google collects your Android
+advertising ID, IP address (approximate location only), device information,
+app-interaction and diagnostic data. Personalisation depends on your consent
+and region. Reset your advertising ID or opt out in Android Settings →
+Privacy → Ads. Google's policy: https://policies.google.com/privacy
 
-- Reports you file about content or an account (the reason you pick and
-  any note you add) and users you block. We use these to review content
-  and keep the App safe. A video, comment, or chain reported by three
-  different users is hidden automatically until it is reviewed.
+**1.6 Purchases and creator monetisation**
+If in-app purchases (subscriptions, coins, gifts) are offered, they are paid
+through Google Play; Google processes payment and we never see card details.
+We store the purchase record needed to unlock the item. Creators who set up
+payouts submit payout details, stored encrypted and shown only masked, used
+only to pay that creator.
 
-### 1.4 Advertising — Google AdMob
+**1.7 GIFs, notifications, translation, support**
+- GIF search terms are sent to Giphy to fetch results; a GIF you pick is
+  stored with your content.
+- If notifications are on, Firebase gives the App a device push token, which
+  we store to send notifications (messages, mentions, likes, follows).
+- Caption/comment translation runs on your device.
+- Support tickets and help-desk questions are stored so we can reply.
 
-The App shows ads from Google AdMob (sponsored posts inside the video
-feed). To serve ads, Google collects:
+**1.8 What we do NOT collect**
+No precise location, contacts, call logs, SMS, health or biometric data, or
+card details. No separate analytics/crash SDK. We do not sell personal data.
 
-- Your Android advertising ID
-- IP address (used for approximate location only — we never collect
-  your precise location)
-- Device information and app-interaction data
-- Diagnostic data
+### 2. How we use your information
+To run accounts, feeds (For You/Following/India/Debates), posts, debates,
+videos, messages, search, notifications and share previews; to show content
+to the audience your settings allow; to keep the App safe; to confirm Google
+Play purchases and pay creators; to answer support; and to show labelled ads.
 
-Whether ads are personalised depends on your consent and region settings.
-You can reset your advertising ID or opt out of personalised ads in
-Android Settings → Privacy → Ads. Google's own privacy policy applies
-to this data: https://policies.google.com/privacy
+### 3. Who we share data with
+Only providers needed to run the App:
+- **Supabase** — database and file storage (account data and content).
+- **Render** — backend server hosting.
+- **Cloudflare** — share-link preview pages (public post/video/profile
+  preview data only).
+- **Google** — Sign-In (account email/name/photo), Firebase push
+  notifications, AdMob advertising, Google Play payments.
+- **Giphy** — GIF search terms.
+- **Resend** — sending account/support email.
+Public content can be viewed by anyone using the App, and public share links
+work outside the App. Private content is shown only to people your settings
+allow.
 
-### 1.5 Monetisation and payments
+### 4. Your choices and rights
+Email slayscroll73@gmail.com from your account email, or use in-App paths.
+We acknowledge requests within 24 hours and resolve within 15 days.
+- **Access/correction** — request a copy of your data; edit profile in App.
+- **Delete content** — delete your own posts, videos, replies and comments.
+- **Delete account** — Settings → Delete account, the web deletion page, or
+  email us. We delete your account, profile, content, messages, likes and
+  follows, including stored files. Public copies may remain briefly in
+  caches or on other people's devices, and previews already shared in other
+  apps may persist there.
+- **Block/report**, **private account**, and **notification controls** are in
+  the App.
+- Withdrawing consent means deleting your account, as the App cannot run
+  without account data.
+- **Grievance / data-protection contact:** Dheeraj Kumar Yadav,
+  slayscroll73@gmail.com.
+- If your data is breached, we will tell affected users without delay and
+  inform the Data Protection Board of India as required.
 
-- Creator subscriptions and gifts are paid through Google Play. Google
-  processes the payment and confirms the purchase to us; the App never
-  sees your card details.
-- We store the purchase record needed to unlock the subscription or
-  credit the gift (for example, the product, amount tier, status, and
-  time).
-- Creators who set up payouts submit payout details (bank transfer or
-  PayPal). Payout details are stored encrypted, shown back only in
-  masked form, and used only to pay that creator. We also store earnings
-  and payout records for creators.
+### 5. Security and retention
+Passwords are hashed; traffic uses HTTPS; sessions can be revoked. Account
+data and content are kept while your account exists or until you delete them.
+Messages are kept while the conversation/account exists. Reports are kept 90
+days after resolution. Push tokens are kept while needed for that device.
+Data from removed features is deleted with your account. Server logs are kept
+only as long as needed to run the service.
 
-### 1.6 Support
+### 6. Age — 18 and over
+Slay & Scroll is for people aged 18+. We do not knowingly collect data from
+anyone under 18; email us and we will delete such an account.
 
-- Questions you ask the help desk and support tickets you send are stored
-  so the operator can read them and reply. A ticket can include your
-  account email, username, subject, and message.
+### 7. Permissions
+Internet; photos/videos only that you choose to upload; notifications only if
+you allow them; camera/microphone only if you use them to create content.
 
-### 1.7 GIF search, notifications, and translation
+### 8. Changes
+The new version will be posted in the App and at the public policy address
+with an updated effective date. Continued use means you accept it.
 
-- When you search for a GIF in comments or battle chat, your GIF search
-  terms are sent to Giphy to fetch GIF results. A GIF you choose is
-  downloaded and uploaded to our storage so it can be shown in the App.
-- If notifications are on, Firebase gives the App a device push token. We
-  store that token to send push notifications, such as likes, comments,
-  follows, and messages. You can turn notifications off in the App or in
-  your device settings.
-- Caption and comment translation runs on your device. The App does not
-  send the text to a translation server to translate it.
+### 9. Content complaints, copyright, child safety
+Report content/accounts in the App. Copyright owners can email the Grievance
+Officer with a link and proof of ownership; we remove verified infringing
+content promptly. Non-consensual intimate images are removed within 24 hours
+of complaint. Sexual content involving children is strictly prohibited,
+removed immediately when we learn of it, and reported through India's
+National Cybercrime Reporting Portal (cybercrime.gov.in). Child-safety and
+grievance contact: Dheeraj Kumar Yadav, slayscroll73@gmail.com —
+acknowledged within 24 hours, resolved within 15 days.
 
-### 1.8 What we do NOT collect
-
-- No precise location. Your account country comes from your device's
-  region setting, not from GPS.
-- No contacts, call logs, SMS, or files outside what you choose to upload.
-- No health or biometric data.
-- No card details — Google Play processes payments (see section 1.5).
-- No separate analytics or crash-reporting SDK is built into the App.
-
-## 2. How we use your information
-
-- To run the App: accounts, profiles, feeds, likes, comments, follows,
-  search, messages, chains, battles, and notifications.
-- To show your profile and content to the audience allowed by your
-  settings.
-- To keep the App safe: reviewing reports and removing content that
-  breaks the rules.
-- To run creator monetisation: confirming Google Play purchases,
-  crediting gifts and subscriptions, and paying creators who set up
-  payouts.
-- To answer support questions and tickets.
-- To show ads, through Google AdMob (see section 1.4).
-
-We do **not** sell your personal data to anyone.
-
-## 3. Who we share data with
-
-Only the service providers needed to run the App:
-
-| Provider | What they do | Where | What they receive |
-| --- | --- | --- | --- |
-| Supabase | Database and file storage | India (ap-south-1) | Account data, videos, comments, photos, messages, and other content the App stores |
-| Render | Hosting for the App's backend server | USA | Account data and content the backend handles |
-| Google (AdMob) | Advertising, as described in section 1.4 | Global | Advertising ID, IP address, device data |
-| Google Play | Payments for creator subscriptions and gifts | Global | Payment processed by Google; we receive purchase confirmation and status |
-| Firebase (Google) | Push notifications | Global | Device push token and notification delivery data |
-| Giphy | GIF search | Global | GIF search terms you type when you search for a GIF |
-
-We do not share your data with any other third party. These providers
-process data only to provide their services to us.
-
-Content you make public can be watched by anyone using the App, and share
-links to public content work outside the App too. Content limited by
-privacy or subscriber settings is shown only to people allowed by those
-settings.
-
-## 4. Your rights — what you can ask for
-
-You can exercise these rights in the App where a path exists, or by
-emailing slayscroll73@gmail.com from the email address on your
-account. We acknowledge every request within 24 hours and resolve it
-within 15 days.
-
-- **Access — get a copy of your data.** Email us and ask for a copy. It
-  can include your profile, videos, comments, likes, follows, blocks, and
-  reports you filed.
-- **Correction — fix something wrong.** Change your display name, bio,
-  photo, and interests in the App (Profile → Edit profile). Your account
-  country is set at sign-up and cannot be changed in the App. For
-  anything else, email us.
-- **Erasure — delete your account and data.** In the App, go to
-  Settings → Delete account and confirm; or use the web deletion page
-  at https://streamly-backend-aoin.onrender.com/delete-account. You
-  can also email slayscroll73@gmail.com from the email address on
-  your account and ask for your account to be deleted. We will delete
-  your account, profile, videos, comments, likes, and follows. Public
-  copies may remain in caches or on other people's devices for a short
-  time after deletion.
-- **Delete your content** — you can delete your own videos and comments.
-- **Block and report** — you can block any user and report content or an
-  account from inside the App.
-- **Grievance** — if you have a complaint about your data or about
-  content on the App, write to our Grievance Officer — Dheeraj Kumar
-  Yadav, slayscroll73@gmail.com (see section 9).
-- **Withdrawal of consent** — the App does not use consent-based
-  processing beyond running your account: you must be 18 or over, and
-  the App needs your account details to work at all. So withdrawing
-  consent means deleting your account — use Settings → Delete
-  account, or email us, and we will delete it.
-
-**Data-protection contact (authorised person):** Dheeraj Kumar Yadav,
-slayscroll73@gmail.com — the same person as the Grievance Officer.
-Write to this address for any privacy request above.
-
-**If your data is breached:** we will tell affected users without
-delay, and we will inform the Data Protection Board of India as the
-Rules require.
-
-## 5. Data security and retention
-
-- Passwords are stored only as hashes. All traffic between the App and
-  its servers uses HTTPS.
-- **Account data** — kept while your account exists, and deleted when
-  your account is deleted (see section 4).
-- **Videos, photos, and comments** — deleted when you delete them. Public
-  copies may persist briefly in caches.
-- **Messages, chains, and battle chat** — kept while the conversation,
-  chain, battle, or account exists, or until you delete the content
-  where the App allows it. Live chains expire after 24 hours; saved
-  highlights stay until removed or the account is deleted.
-- **Support questions and tickets** — kept so we can reply and keep a
-  record of the request.
-- **Payout details and payout records** — kept while the creator keeps
-  them or the account exists, and deleted with the account.
-- **Push tokens** — kept while they are needed to send notifications to
-  that device.
-- **Reports** — kept for 90 days after a report is resolved, then
-  deleted.
-- **Deletion-request records** — kept as the admin audit trail of
-  account deletions.
-- **Server logs** — kept only as long as needed to run the service.
-- There is no automatic retention purger yet — apart from account
-  deletion, which removes your data when you ask for it, retention
-  beyond the periods above is enforced manually for now.
-
-## 6. Age — 18 and over
-
-Slay & Scroll is for people aged **18 and over**. We do not knowingly
-collect information from children under 18. Your date of birth is
-collected at sign-up only to enforce the 18+ age check. If you believe
-a person under 18 has created an account, email us at
-slayscroll73@gmail.com and we will delete the account.
-
-## 7. Permissions the App asks for
-
-- **Internet** — to load videos and talk to the App's servers.
-- **Camera** — only when you record a video or take a photo inside the App.
-- **Microphone** — only when you record video or voice notes, so your recordings have sound.
-- **Photos and videos** — only the photos and videos you choose to upload (profile photo or profile video, video posts, messages, chains, comments, or battle chat), chosen in the App's media picker.
-- **Notifications** — only if you allow them, to alert you about activity
-  in the App.
-
-## 8. Changes to this policy
-
-If we change this policy, the new version will be posted in the App and
-at the public policy address, and the effective date above will be
-updated. Continued use of the App after a change means you accept the
-new policy.
-
-## 9. Content complaints, copyright and grievance officer
-
-- **Report content that breaks the rules** — report content or an account
-  from inside the App. A video, comment, or chain reported by three
-  different users is hidden automatically until it is reviewed by a
-  person.
-- **Copyright** — if your video or other work was posted on Slay &
-  Scroll without your permission, email the Grievance Officer below
-  with a link to the video and proof that the work is yours. We will
-  remove it promptly once we have checked the complaint.
-- **Grievance Officer** — Dheeraj Kumar Yadav,
-  **slayscroll73@gmail.com**. Complaints about content, copyright, or
-  privacy are acknowledged within 24 hours and resolved within 15 days.
-- **Child safety** — Sexual content involving children is strictly
-  prohibited on Slay & Scroll. We remove such content immediately
-  when we learn of it and report it to the authorities through
-  India's National Cybercrime Reporting Portal (cybercrime.gov.in).
-  Our child-safety point of contact is our Grievance Officer —
-  Dheeraj Kumar Yadav, slayscroll73@gmail.com.
-- **Non-consensual intimate images** — Complaints about
-  non-consensual intimate images, nudity, or morphed images of you
-  are removed within 24 hours of your complaint.
-- Content involving the sexual exploitation of children is removed
-  immediately and reported to the authorities.
-
-## 10. Contact
-
-Questions, requests, or complaints about privacy:
-
-**Email: slayscroll73@gmail.com**
+### 10. Contact
+**slayscroll73@gmail.com**
