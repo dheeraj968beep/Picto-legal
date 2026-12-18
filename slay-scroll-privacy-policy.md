@@ -1,6 +1,6 @@
 # Privacy Policy — Slay & Scroll
 
-**Effective date: 18 December 2026**
+**Effective date: 19 December 2026**
 
 Slay & Scroll ("the App") is a social app: you can post text, photos and
 videos, start and join Debate Posts, watch videos, reply, repost and quote,
@@ -98,8 +98,8 @@ Play purchases and pay creators; to answer support; and to show labelled ads.
 
 ### 3. Who we share data with
 Only providers needed to run the App:
-- **Supabase** — database and file storage (account data and content).
-- **Render** — backend server hosting.
+- **Amazon Web Services (AWS)** — backend server and database hosting (Sydney, Australia), and storage/delivery of photos, videos and other uploaded media through Amazon S3 and Amazon CloudFront.
+- **Supabase and Render** — previous database, storage and hosting providers. Backup copies are kept during the move to AWS and are not used to run the App for updated versions.
 - **Cloudflare** — share-link preview pages (public post/video/profile
   preview data only) and Workers AI image generation for @slay (the
   image prompt you write in your public post/reply).
