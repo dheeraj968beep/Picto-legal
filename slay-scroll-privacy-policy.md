@@ -50,12 +50,14 @@ previews.
 
 **1.3A Slay AI assistant (@slay)**
 If you mention @slay in a public post or reply, your question and the
-public post it replies to are sent to our AI providers (Groq and/or
-Google AI) to generate an answer, posted as a reply from the labelled
-@slay AI account. We never send your email, date of birth, direct
-messages or private-account content to AI providers. AI answers can
-be wrong. Do not put personal or sensitive information in a question
-to @slay.
+public post it replies to are sent to our AI providers (Google AI for
+text answers; Cloudflare Workers AI for images you ask @slay to draw)
+to generate an answer or image, posted as a reply from the labelled
+@slay AI account. Generated images are stored with the reply like other
+post media. We never send your email, date of birth, direct messages or
+private-account content to AI providers. AI answers and images can be
+wrong. Do not put personal or sensitive information in a question or
+image request to @slay.
 
 **1.4 Reports and blocks (safety)**
 Reports you file (reason and any note) and users you block. A post, reply,
@@ -99,11 +101,12 @@ Only providers needed to run the App:
 - **Supabase** — database and file storage (account data and content).
 - **Render** — backend server hosting.
 - **Cloudflare** — share-link preview pages (public post/video/profile
-  preview data only).
+  preview data only) and Workers AI image generation for @slay (the
+  image prompt you write in your public post/reply).
 - **Google** — Sign-In (account email/name/photo), Firebase push
   notifications, AdMob advertising, Google Play payments.
 - **Giphy** — GIF search terms.
-- **Groq and Google AI** — generating @slay AI answers from your public
+- **Google AI** — generating @slay AI text answers from your public
   question and the public post it replies to.
 - **Resend** — sending account/support email.
 Public content can be viewed by anyone using the App, and public share links
